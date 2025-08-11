@@ -1,0 +1,1078 @@
+<!DOCTYPE html>
+    <html lang="en"
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Our Services</title>
+        
+        <link rel="stylesheet" type="text/css" href="services-flexbox.css">
+        <link href='https://unpkg.com/boxicons@2.0.9/css/boxicons.min.css' rel='stylesheet'>
+         <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
+<style>
+ *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+ }
+
+ body{
+    background:#f1f1f1;
+    font-family:'raleway', sans-serif;
+ }
+
+ .services{
+    min-height:100vh;
+    width:80%;
+    margin:0 auto;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+
+ }
+
+ .services h1{
+    font-size:35px;
+    margin:20px;
+    text-align:center;
+    font-family: Arial, Helvetica, sans-serif;
+
+ }
+
+ .services p{
+    text-align:center;
+    font-size:16px;
+    margin-bottom:50px;
+
+ }
+
+ .container{
+    display:flex;
+    justify-content:center;
+    text-align:center;
+    margin:0 auto;
+    flex-wrap:wrap;
+
+
+ }
+
+ .box{
+    height:150px;
+    width:500px;
+    border-radius:20px;
+    background:#fff;
+    border-top:1px solid rgba(0,0,0,0.2);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    margin-bottom:10px;
+    margin-right:20px;
+    padding:10px 15px;
+    box-shadow:10px 10px 30px rgba(0,0,0,0.2);
+}
+
+.icon{
+    height:110px;
+    width:150px;
+
+}
+ .icon i{
+font-size:60px;
+color:orange;
+
+ }
+
+ .details{
+    height:110px;
+
+ }
+ .details h3{
+    font-size:25px;
+    margin-bottom:10px;
+    text-align:left;
+
+ }
+
+ .details p{
+    text-align:left;
+ }
+
+ /***** Responsive DEsign ***********/
+
+ @media(max-width:768px){
+    .container{
+        width:98%;
+        margin:0 auto;
+
+    }
+    .box{
+        height:180px;
+        margin-bottom:20px;
+
+    }
+ }
+
+ footer{
+    background-color:#111;
+
+ }
+
+ .footerContainer{
+    width:100%;
+    padding:70px 30px 20px;
+ }
+
+ .socialIcons{
+    display:flex;
+    justify-content:center;
+
+ }
+
+ .socialIcons a{
+    text-decoration:none;
+    padding:10px;
+    background-color:white;
+    margin:10px;
+    border-radius:50%;
+ }
+
+ .socialIcons a i{
+    font-size:2rem;
+    color:black;
+    opacity:0.9;
+ }
+
+ /* Hover effect on social media Icons */
+ .socialIcons a:hover{
+    background-color:#111;
+    transition:0.5s;
+
+ }
+ .socialIcons a:hover i{
+    color:white;
+    transition:0.5s;
+ }
+
+ .footerNav{
+    margin:30px 0;
+
+ }
+
+ .footerNav ul{
+    display:flex;
+    justify-content:center;
+     
+ }
+
+ .footerNav ul li a{
+    color:rgb(247, 240, 234);
+    margin:20px;
+    text-decoration:none;
+    font-size:1.3rem;
+    opacity:0.7;
+    transition:0.5s;
+    
+
+ }
+ .footerNav ul li a:hover{
+opacity:5;
+color:orange;
+ }
+
+ .footerBottom{
+    background-color:#000;
+    padding:20px;
+    text-align:center;
+ }
+
+ .footerBottom p{
+    color:white;
+    text-align: center;
+    text-decoration: none;
+ }
+
+ @media (max-width: 700px){
+    .footerNav ul{
+        flex-direction: column;
+    }
+    .footerNav ul li{
+        width:100%;
+        text-align:center;
+        margin:10px;
+    }
+ }
+
+ /* HEADER */
+header{
+    position:relative;
+    padding:0 2rem;
+}
+.navbar{
+    width:100%;
+    height:60px;
+    max-width:1200px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.navbar .logo a{
+    font-size:1.5rem;
+    font-weight:bold;
+     
+}
+
+.navbar .links{
+    display:flex;
+    gap:2rem;
+}
+
+.navbar .toggle_btn{
+    color:white;
+    font-size:1.5rem;
+    cursor:pointer;
+    display:none;
+}
+
+.action_btn{
+    background-color:orange;
+    color:rgb(232, 232, 240);
+    padding:0.5rem 1rem;
+    border:none;
+    outline:none;
+    border-radius:20px;
+    font-size:0.8rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:scale 0.2 ease;
+
+}
+.action_btn:hover{
+    scale:1.05;
+    color:white;
+}
+
+.action_btn:active{
+    scale:0.95;
+}
+/* DROPDOWN MENU */
+.dropdown_menu{
+    display:none;
+    position:absolute;
+    right:2rem;
+    top:60px;
+    height:0;
+    width:300px;
+    background:rgba(255, 255, 255, 0.1);
+    backdrop-filter:blur(15px);
+    border-radius:10px;
+    overflow:hidden;
+    transition:height .2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+}
+.dropdown_menu.open{
+    height:240px;
+
+}
+.dropdown_menu li{
+    padding:0.7rem;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.dropdown_menu .action_btn{
+    width:100px;
+    display:flex;
+    justify-content:center;
+
+}
+
+/* HERO */
+section#hero{
+    height:calc(100vh-60px);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:rgb(245, 244, 244);
+}
+
+#hero h1{
+    font-size:1rem;
+    margin-bottom:1rem;
+    color:rgba(253, 123, 1, 0.986);
+    
+}
+
+/*RESPONSIVE DESIGN */
+@media(max-width: 992px){
+    .navbar .links, 
+    .navbar .action_btn{
+        display:none;
+    }
+    .navbar .toggle_btn{
+        display:block;
+    }
+}
+.dropdown_menu{
+    display:block;
+}
+@media(max-width: 576px){
+.dropdown_menu{
+    left:2rem;
+    width:unset;
+}
+}
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'open sans', sans-serif;
+}
+body{
+    height:100vh;
+    background-color:#000;
+    background-color:#f5f5f5;
+    background-size:cover;
+    background-position:center;
+    background-repeat:no repeat;
+    height:100px;
+    width:100vw;
+    background-size: 600px;
+}
+li{
+    list-style:none;
+
+}
+
+a{
+    text-decoration:none;
+    color:rgb(20, 20, 20);
+    font-size:1rem;
+}
+a:hover{
+    color:orange;
+}
+
+/* HEADER */
+header{
+    position:relative;
+    padding:0 2rem;
+}
+.navbar{
+    width:100%;
+    height:60px;
+    max-width:1200px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.navbar .logo a{
+    font-size:1.5rem;
+    font-weight:bold;
+     
+}
+
+.navbar .links{
+    display:flex;
+    gap:2rem;
+}
+
+.navbar .toggle_btn{
+    color:white;
+    font-size:1.5rem;
+    cursor:pointer;
+    display:none;
+}
+
+.action_btn{
+    background-color:orange;
+    color:rgb(232, 232, 240);
+    padding:0.5rem 1rem;
+    border:none;
+    outline:none;
+    border-radius:20px;
+    font-size:0.8rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:scale 0.2 ease;
+
+}
+.action_btn:hover{
+    scale:1.05;
+    color:white;
+}
+
+.action_btn:active{
+    scale:0.95;
+}
+/* DROPDOWN MENU */
+.dropdown_menu{
+    display:none;
+    position:absolute;
+    right:2rem;
+    top:60px;
+    height:0;
+    width:300px;
+    background:rgba(255, 255, 255, 0.1);
+    backdrop-filter:blur(15px);
+    border-radius:10px;
+    overflow:hidden;
+    transition:height .2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+}
+.dropdown_menu.open{
+    height:240px;
+
+}
+.dropdown_menu li{
+    padding:0.7rem;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.dropdown_menu .action_btn{
+    width:100px;
+    display:flex;
+    justify-content:center;
+
+}
+/* HERO */
+section#hero{
+    height:calc(100vh-60px);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:rgb(245, 244, 244);
+}
+
+#hero h1{
+    font-size:1rem;
+    margin-bottom:1rem;
+    color:rgba(253, 123, 1, 0.986);
+    
+}
+
+/*RESPONSIVE DESIGN */
+@media(max-width: 992px){
+    .navbar .links, 
+    .navbar .action_btn{
+        display:none;
+    }
+    .navbar .toggle_btn{
+        display:block;
+    }
+}
+.dropdown_menu{
+    display:block;
+}
+@media(max-width: 576px){
+.dropdown_menu{
+    left:2rem;
+    width:unset;
+}
+}
+
+span{
+    position:relative;
+    font-family:"Lato", sans-serif;
+    top:20px;
+    color:orange
+    display:inline-block;
+    font-size:5rem;
+    text-shadow:0 1px 0 #b7b7b7, 0 2px 0 #b7b7b7, 0 3px 0 #b7b7b7, 0 4px 0 #b7b7b7, 0 5px 0 #b7b7b7, 6px 0 transparent, 0 7px 0 transparent 0 8px 0 transparent, 0 9px 0 transparent, 0 10px 10px rgba(0, 0.05);
+animation:bounce 0.4s ease infinite alternate;
+
+}
+
+h1 span:nth-child(2){
+    animation-delay:0.1s;
+}
+
+h1 span:nth-child(3){
+    animation-delay:0.2s;
+}
+
+h1 span:nth-child(4){
+    animation-delay:0.3s;
+}
+
+h1 span:nth-child(5){
+    animation-delay:0.4s;
+}
+h1 span:nth-child(6){
+    animation-delay:0.5s;
+}
+
+@keyframes bounce{
+    100%{
+        top:-20px;
+        text-shadow:0 1px 0 #ccc, 0 2px 0 #ccc, 0 3px 0 #ccc, 0 4px 0 #ccc, 0 5px 0 #ccc, 0 6px 0 #ccc, 0 7px 0 #ccc, 0 8px 0 #ccc, 0 9px 0 #ccc, 0 60px 30px rgba(0, 0, 0, 0.3);
+    }
+}
+
+h2{
+    color:rgb(247, 243, 235);
+    font-size: 50px;
+}
+
+h3{
+    color:#000000;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 30px;
+}
+
+ footer{
+    background-color:#111;
+
+ }
+
+ .footerContainer{
+    width:100%;
+    padding:70px 30px 20px;
+ }
+
+ .socialIcons{
+    display:flex;
+    justify-content:center;
+
+ }
+
+ .socialIcons a{
+    text-decoration:none;
+    padding:10px;
+    background-color:white;
+    margin:10px;
+    border-radius:50%;
+ }
+
+ .socialIcons a i{
+    font-size:2rem;
+    color:black;
+    opacity:0.9;
+ }
+
+ /* Hover effect on social media Icons */
+ .socialIcons a:hover{
+    background-color:#111;
+    transition:0.5s;
+
+ }
+ .socialIcons a:hover i{
+    color:white;
+    transition:0.5s;
+ }
+
+ .footerNav{
+    margin:30px 0;
+
+ }
+
+ .footerNav ul{
+    display:flex;
+    justify-content:center;
+     
+ }
+
+ .footerNav ul li a{
+    color:rgb(247, 240, 234);
+    margin:20px;
+    text-decoration:none;
+    font-size:1.3rem;
+    opacity:0.7;
+    transition:0.5s;
+    
+
+ }
+ .footerNav ul li a:hover{
+opacity:5;
+color:orange;
+ }
+
+ .footerBottom{
+    background-color:#000;
+    padding:20px;
+    text-align:center;
+ }
+
+ .footerBottom p{
+    color:white;
+    text-align: center;
+    text-decoration: none;
+ }
+
+ @media (max-width: 700px){
+    .footerNav ul{
+        flex-direction: column;
+    }
+    .footerNav ul li{
+        width:100%;
+        text-align:center;
+        margin:10px;
+    }
+ }
+ .font{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+ }
+
+ footer{
+    size:cover;
+ }
+
+   .links{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    font-size: 35px;
+    
+   }
+
+  h3{
+    text-align:center;
+    font-size:30px;
+    margin:0;
+    padding-top:10px;
+
+  }   
+  a{
+    text-decoration:none;
+
+  }
+
+  .gallery{
+    display:flex;
+    flex-wrap:wrap;
+    width:100%;
+    justify-content:center;
+    align-items:center;
+    margin:50px 0;
+  }
+
+  .content{
+    width:20%;
+    margin:15px;
+    box-sizing:border-box;
+    float:left;
+    text-align:center;
+    border-radius:20px;
+    cursor:pointer;
+    padding-top:10px;
+    box-shadow:0 14px 28px rgba(0,0,0,0.25),
+    0 10px 10px rgba(0,0,0,0.22);
+    transition:.4s;
+    background:white;
+  }
+
+  .content:hover{
+    box-shadow:0 3px 6px rgba(0,0,0,0.16),
+    0 3px 6px rgba(0,0,0,0.23);
+    transform:translate(0px, -8px);
+  }
+
+  img{
+width:200px;
+height:200px;
+text-align:center;
+margin:0 auto;
+display:block;
+
+}
+
+p{
+    text-align:center;
+    color:#b2bec3;
+    padding-top:0 8px;
+}
+
+h6{
+    font-size:26px;
+    text-align:center;
+    color:#222f3e;
+    margin:0;
+}
+ul{
+    list-style:none;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:0;
+
+}
+
+li{
+    padding:5px;
+
+}
+
+.fa{
+    font-size:26px;
+    transition:.4s;
+     
+}
+
+.checked{
+    color:#ff9f43;
+}
+
+.fa:hover{
+    transform:scale(1.3);
+    transition:.6s;
+
+}
+
+button{
+    text-align:center;
+    font-size:24px;
+    color:#fff;
+    width:100%;
+    padding:15px;
+    border:0;
+    outline:none;
+    cursor:pointer;
+    margin-top:5px;
+    border-bottom-right-radius:20px;
+    border-bottom-left-radius:20px;
+
+
+
+}
+
+.buy-1{
+    background:#2183a2;
+}
+
+.buy-2{
+    background:#3b3e6e;
+}
+
+.buy-3{
+    background:#0b0b0b;
+}
+
+.buy-4{
+    background:#ff9f43;
+}
+
+@media(max-width:1000px){
+    .content{
+        width:45%;
+
+    }
+
+    
+}
+
+@media(max-width:750px){
+    .content{
+        width:100%;
+        
+    }
+
+    
+}
+
+.lorem{
+    height:300px;
+    width:500px;
+}
+
+.leo{
+    color:orange;
+    font-size:70px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</style>
+
+    </head>
+    <body>
+        <header>
+            <div class="navbar">
+
+                <div class="logo"><a href="leo.html">HESHIMA MULTI-SERVICES </a></div>
+                <ul class="links">
+                    <li><a href="leo.html">HOME</a></li>
+                    <li><a href="gallery.html">GALLERY </a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li><a href="pricing.html">PRICING</a></li>
+                    <li><a href="about_us.html">ABOUT</a></li>
+             </ul>
+
+             <a href="login.html" class="action_btn">Get started</a>
+             <div class="toggle_btn">
+                <i class="fa-solid fa-bars"></i>
+             </div>
+             <div class="dropdown_menu">
+                <li><a href="leo.html">HOME</a></li>
+                    <li><a href="gallery.html">GALLERY</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li><a href="pricing.html">PRICING</a></li>
+                    <li><a href="about_us.html">ABOUT</a></li>
+
+               <li><a href="signup.html" class="action_btn">Get started</a> </li>
+             </div>
+            </div>
+        </header>
+
+         <div class="services">
+            <h3>Our Services</h3>
+            <p>Leopold is a goiod boy for life</p>
+            <div class="container">
+                <div class="box">
+                    <div class="icon">
+                        <i class="bx bx-camera"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Photography & Videography</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+ <div class="box">
+                    <div class="icon">
+                        <i class="bxr bxs-microphone"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Master of Ceremony (MC)</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-translate"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Interpretation & Translations</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-school"></i>
+                    </div>
+                    <div class="details">
+                        <h3>University & College Admissions</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-store"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Jobs searching & Interview Coaching
+                        </h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-car"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Driving license facilitation</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-dollar"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Tax filling & Job Application</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-plane-land"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Flight and hotel booking</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-trash"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Cleaning & Sanitation services</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-truck"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Moving & Delivery Services</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-hospital"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Auto, Life & Medical Insurance</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-globe"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Legal & Immigration Services</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-tabs"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Logo & website designing</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-computer"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Computer maintenance</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-windows"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Os & Softwares Installation</h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+<div class="box">
+                    <div class="icon">
+                        <i class="bx bx-snowflake"></i>
+                    </div>
+                    <div class="details">
+                        <h3>Yard Mowing & Snow Shaveling
+                        </h3>
+                        <p>Leoopold loves Teeagan</p>
+                    </div>
+                </div>
+
+
+
+
+
+
+
+
+            </div>
+         </div>
+
+
+
+    </body>
+    <br/>
+    <br/>
+    <footer>
+    <div class="footerContainer">
+            <div class="socialIcons">
+                <a href=""><i class="fab fa-facebook"></i></a>
+                <a href=""><i class="fab fa-instagram"></i></a>
+                <a href=""><i class="fab fa-twitter"></i></a>
+                <a href=""><i class="fab fa-youtube"></i></a>
+                <a href=""><i class="fab fa-linkedin"></i></a>
+                 
+
+</div>
+<div class="footerNav">
+    <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="">Gallery</a></li>
+        <li><a href="">Services</a></li>
+        <li><a href="">Contact</a></li>
+        <li><a href="">Pricing</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Our Team</a></li>
+    </ul>
+
+</div>
+
+ 
+
+
+    </div>
+    </footer>
+    <div class="footerBottom">
+<p class="font">Copyright &copy; 2025 heshimahms@gmail.com.All rights reserved</p>
+</div>
+
+ <script>
+            const toggleBtn=document.querySelector('.toggle_btn')
+        const toggleBtnIcon=document.querySelector('.toggle_btn i')
+       const dropDownMenu=document.querySelector('.dropdown_menu')
+
+       toggleBtn.onclick=function(){
+        dropDownMenu.classList.toggle('open')
+        const isOpen=dropDownMenu.classList.contains('open')
+
+        toggleBtnIcon.classList=isOpen
+        ? 'fa-solid fa-xmark'
+        : 'fa-solid fa-bars'
+    
+    }
+       
+       
+       </script>
+    </html>

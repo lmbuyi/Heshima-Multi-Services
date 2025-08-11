@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta http-equiv="X-UA-Compatible" contents="IE=edge"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+        <link rel="stylesheet" href="style.css"/>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <title>HMS</title>
+     </head>
+<body>
+<div class="gallery">
+
+<div class="content">
+    <img src="file:///C:/Users/Leo.codehs/OneDrive/Desktop/hms/ChatGPT%20Image%20Jul%205,%202025,%2011_51_14%20PM.png" width="70px"
+    height="70px">
+    <h3>Photography</h3>
+    <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor"</p>
+    <h6>$100.00</h6>
+    <ul>
+        <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    </ul>
+    <button class="buy-1">Take order Now</button>
+</div>
+
+<div class="content">
+    <img src="file:///C:/Users/Leo.codehs/OneDrive/Desktop/hms/female-photographer-taking-photo.png" width="70px"
+    height="70px">
+    <h3>Photography</h3>
+    <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor"</p>
+    <h6>$100.00</h6>
+    <ul>
+        <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    </ul>
+     <button class="buy-2">Take order Now</button>
+</div>
+
+
+<div class="content">
+    <img src="file:///C:/Users/Leo.codehs/OneDrive/Desktop/hms/ChatGPT%20Image%20Jul%205,%202025,%2011_51_14%20PM%20(1).png" width="70px"
+    height="70px">
+    <h3>Photography</h3>
+    <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor"</p>
+    <h6>$100.00</h6>
+    <ul>
+        <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star"></i></li>
+    </ul>
+    <button class="buy-3">Take order Now</button>
+</div>
+
+<div class="content">
+    <img src="file:///C:/Users/Leo.codehs/OneDrive/Desktop/hms/ChatGPT%20Image%20Jul%205,%202025,%2011_51_14%20PM%20(1).png" width="70px"
+    height="70px">
+    <h3>Photography</h3>
+    <p>"Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor"</p>
+    <h6>$100.00</h6>
+    <ul>
+        <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star checked"></i></li>
+    <li><i class="fa fa-star"></i></li>
+    </ul>
+     <button class="buy-4">Take order Now</button>
+</div>
+</body>
+</html>
+ 
+

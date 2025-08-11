@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8"/>
+        <meta http-equiv="X-UA-Compatible" contents="IE=edge"/>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+           <link rel="stylesheet" href="style.css"/>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <title>Contact US</title>
+     </head>
+     <style>
+*{
+    margin:0px;
+    padding:0px;
+    box-sizing:border-box;
+    font-family:sans-serif;
+
+}
+.contact{
+    min-height:100vh;
+    background-color:#f5f5f5;
+    padding:50px;
+    text-align:center;
+
+}
+.container{
+    max-width:800px;
+    margin:0 auto;
+
+}
+.container h2{
+    font-size:36px;
+    margin-bottom:40px;
+    color:#333;
+}
+.contact-wrapper{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    grid-gap:30px;
+}
+.contact-form{
+    text-align:left;
+
+}
+.contact-form h3{
+    font-size:24px;
+    margin-bottom:20px;
+    color:#333;
+
+}
+.form-group{
+    margin-bottom:20px;
+
+}
+input, textarea{
+    width:100%;
+    padding:12px;
+    border-radius:8px;
+    border:none;
+    background-color:#f8f9fa;
+    color:#333;
+}
+input:focus,
+textarea:focus{
+    outline:none;
+    box-shadow:0 0 8px #bbb;
+}
+button{
+    display:inline-block;
+    padding:12px 24px;
+    background-color:orange;
+    color:#fff;
+    border:none;
+    cursor:pointer;
+    transition:0.3s ease;
+    border-radius:20px;
+
+}
+button:hover{
+    background-color:rgb(255, 188, 62);
+}
+.contact-info{
+    text-align:left;
+
+}
+.contact-info h3{
+    font-size:24px;
+    margin-bottom:20px;
+    color:#333;
+}
+.contact-info P{
+    margin-bottom:10px;
+    color:#555;
+
+}
+.contact-info i{
+    color:orange;
+    margin-right:10px;
+
+}
+@media screen and (max-width:768px){
+    .container{
+        padding:20px;
+
+    }
+    .contact-wrapper{
+       
+        grid-template-columns: 1fr;
+     
+    }
+}
+footer{
+    background-color:#111;
+
+ }
+
+ .footerContainer{
+    width:100%;
+    padding:70px 30px 20px;
+ }
+
+ .socialIcons{
+    display:flex;
+    justify-content:center;
+
+ }
+
+ .socialIcons a{
+    text-decoration:none;
+    padding:10px;
+    background-color:white;
+    margin:10px;
+    border-radius:50%;
+ }
+
+ .socialIcons a i{
+    font-size:2rem;
+    color:black;
+    opacity:0.9;
+ }
+
+ /* Hover effect on social media Icons */
+ .socialIcons a:hover{
+    background-color:#111;
+    transition:0.5s;
+
+ }
+ .socialIcons a:hover i{
+    color:white;
+    transition:0.5s;
+ }
+
+ .footerNav{
+    margin:30px 0;
+
+ }
+
+ .footerNav ul{
+    display:flex;
+    justify-content:center;
+     
+ }
+
+ .footerNav ul li a{
+    color:rgb(247, 240, 234);
+    margin:20px;
+    text-decoration:none;
+    font-size:1.3rem;
+    opacity:0.7;
+    transition:0.5s;
+    
+
+ }
+ .footerNav ul li a:hover{
+opacity:5;
+color:orange;
+ }
+
+ .footerBottom{
+    background-color:#000;
+    padding:20px;
+    text-align:center;
+ }
+
+ .footerBottom p{
+    color:white;
+    text-align: center;
+    text-decoration: none;
+ }
+
+ @media (max-width: 700px){
+    .footerNav ul{
+        flex-direction: column;
+    }
+    .footerNav ul li{
+        width:100%;
+        text-align:center;
+        margin:10px;
+    }
+ }
+ .font{
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 20px;
+ }
+
+ footer{
+    size:cover;
+ }
+
+/* HEADER */
+header{
+    position:relative;
+    padding:0 2rem;
+}
+.navbar{
+    width:100%;
+    height:60px;
+    max-width:1200px;
+    margin:0 auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.navbar .logo a{
+    font-size:1.5rem;
+    font-weight:bold;
+     
+}
+
+.navbar .links{
+    display:flex;
+    gap:2rem;
+}
+
+.navbar .toggle_btn{
+    color:white;
+    font-size:1.5rem;
+    cursor:pointer;
+    display:none;
+}
+
+.action_btn{
+    background-color:orange;
+    color:rgb(232, 232, 240);
+    padding:0.5rem 1rem;
+    border:none;
+    outline:none;
+    border-radius:20px;
+    font-size:0.8rem;
+    font-weight:bold;
+    cursor:pointer;
+    transition:scale 0.2 ease;
+
+}
+.action_btn:hover{
+    scale:1.05;
+    color:white;
+}
+
+.action_btn:active{
+    scale:0.95;
+}
+/* DROPDOWN MENU */
+.dropdown_menu{
+    display:none;
+    position:absolute;
+    right:2rem;
+    top:60px;
+    height:0;
+    width:300px;
+    background:rgba(255, 255, 255, 0.1);
+    backdrop-filter:blur(15px);
+    border-radius:10px;
+    overflow:hidden;
+    transition:height .2s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+
+}
+.dropdown_menu.open{
+    height:240px;
+
+}
+.dropdown_menu li{
+    padding:0.7rem;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+.dropdown_menu .action_btn{
+    width:100px;
+    display:flex;
+    justify-content:center;
+
+}
+/* HERO */
+section#hero{
+    height:calc(100vh-60px);
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    justify-content:center;
+    text-align:center;
+    color:rgb(245, 244, 244);
+}
+
+#hero h1{
+    font-size:1rem;
+    margin-bottom:1rem;
+    color:rgba(253, 123, 1, 0.986);
+    
+}
+
+/*RESPONSIVE DESIGN */
+@media(max-width: 992px){
+    .navbar .links, 
+    .navbar .action_btn{
+        display:none;
+    }
+    .navbar .toggle_btn{
+        display:block;
+    }
+}
+.dropdown_menu{
+    display:block;
+}
+@media(max-width: 576px){
+.dropdown_menu{
+    left:2rem;
+    width:unset;
+}
+}
+ 
+     </style>
+     <body>
+          <header>
+            <div class="navbar">
+
+                <div class="logo"><a href="leo.html">HESHIMA MULTI-SERVICES </a></div>
+                <ul class="links">
+                    <li><a href="leo.html">HOME</a></li>
+                    <li><a href="gallery.html">GALLERY </a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li><a href="pricing.html">PRICING</a></li>
+                    <li><a href="about_us.html">ABOUT</a></li>
+             </ul>
+
+             <a href="login.html" class="action_btn">Get started</a>
+             <div class="toggle_btn">
+                <i class="fa-solid fa-bars"></i>
+             </div>
+             <div class="dropdown_menu">
+                    <li><a href="leo.html">HOME</a></li>
+                    <li><a href="gallery.html">GALLERY</a></li>
+                    <li><a href="services.html">SERVICES</a></li>
+                    <li><a href="contact.html">CONTACT</a></li>
+                    <li><a href="pricing.html">PRICING</a></li>
+                    <li><a href="about_us.html">ABOUT</a></li>
+
+               <li><a href="login.html" class="action_btn">Get started</a> </li>
+             </div>
+            </div>
+        </header>
+<section class="contact">
+    <div class="container">
+        <h3>Contact Us</h3>
+        <br/>
+        <br/>
+        <div class="contact-wrapper">
+            <div class="contact-form">
+                <h3>Send us a message</h3>
+                <form>
+                    <div class="form-group">
+                        <input type="text" name="name" placeholder="Your Name">                 
+                     </div>
+                      <div class="form-group">
+                        <input type="email" name="email" placeholder="Your Email">                 
+                     </div>
+                     <div class="form-group">
+                         <textarea name="message" placeholder="Your Message"></textarea>               
+                     </div>
+                     <button type="submit">Send Message</button>
+                </form>
+            </div>
+            <div class="contact-info">
+                <h3>Contact Information</h3>
+                <p><i class="fas fa-phone"></i>+1 (531) 3023282</p>
+                <p><i class="fas fa-envelope"></i>info@heshimamultiservices.com</p>
+                <p><i class="fas fa-map-marker-alt"></i>216 S 1st Street Council Bluffs, IA</p>
+            </div>
+        </div>
+    </div>
+
+</section>
+<footer>
+    <div class="footerContainer">
+            <div class="socialIcons">
+                <a href=""><i class="fab fa-facebook"></i></a>
+                <a href=""><i class="fab fa-instagram"></i></a>
+                <a href=""><i class="fab fa-twitter"></i></a>
+                <a href=""><i class="fab fa-youtube"></i></a>
+                <a href=""><i class="fab fa-linkedin"></i></a>
+                 
+
+</div>
+<div class="footerNav">
+    <ul>
+        <li><a href="">Home</a></li>
+        <li><a href="">Gallery</a></li>
+        <li><a href="">Services</a></li>
+        <li><a href="">Contact</a></li>
+        <li><a href="">Pricing</a></li>
+        <li><a href="">About</a></li>
+        <li><a href="">Our Team</a></li>
+    </ul>
+
+</div>
+
+ 
+
+
+    </div>
+    </footer>
+    <div class="footerBottom">
+<p class="font">Copyright &copy; 2025 heshimahms@gmail.com.All rights reserved</p>
+</div>
+        <script>
+            const toggleBtn=document.querySelector('.toggle_btn')
+        const toggleBtnIcon=document.querySelector('.toggle_btn i')
+       const dropDownMenu=document.querySelector('.dropdown_menu')
+
+       toggleBtn.onclick=function(){
+        dropDownMenu.classList.toggle('open')
+        const isOpen=dropDownMenu.classList.contains('open')
+
+        toggleBtnIcon.classList=isOpen
+        ? 'fa-solid fa-xmark'
+        : 'fa-solid fa-bars'
+    
+    }
+       
+       
+       </script>
+     </body>
+     </html>
